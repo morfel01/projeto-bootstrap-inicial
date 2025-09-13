@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <!-- Define a codificação de caracteres como UTF-8 -->
+    <meta charset="UTF-8">
+    <!-- Configura a viewport para responsividade em dispositivos móveis -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Define o título da página -->
+    <title>Minha Página em Bootstrap</title>
+    <!-- Inclui o CSS do Bootstrap via CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Inclui o arquivo CSS personalizado -->
+    <link href="./style.css" rel="stylesheet">
+    <!-- Inclui os ícones do Bootstrap Icons via CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Início do cabeçalho com a área da logo -->
+    <header class="logo-area">
+        <!-- Imagem da logo (usando uma imagem de placeholder) -->
+        <img src="./Assets/eagle-mascot-shirt-vintage-retro-600nw-2354836963.webp" alt="Logo">
+    </header>
+
+    <!-- Início da barra de navegação horizontal -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <!-- Container para centralizar o conteúdo da navbar -->
+        <div class="container-fluid">
+            <!-- Botão de toggle para dispositivos móveis -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <!-- Itens do menu que colapsam em telas menores -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <!-- Lista de itens do menu -->
+                <ul class="navbar-nav mx-auto">
+                    <!-- Item do menu: Início -->
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Início</a>
+                    </li>
+                    <!-- Item do menu: Sobre -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Sobre</a>
+                    </li>
+                    <!-- Item do menu: Serviços -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="galeria.html">Galeria</a>
+                    </li>
+                    <!-- Item do menu: Contato -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contato</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Início do menu vertical de redes sociais -->
+    <aside class="social-menu">
+        <!-- Link para o Facebook -->
+        <a href="#" title="Facebook"><i class="bi bi-facebook"></i></a>
+        <!-- Link para o Twitter -->
+        <a href="#" title="X"><i class="bi bi-twitter-x"></i></a>
+        <!-- Link para o Instagram -->
+        <a href="#" title="Instagram"><i class="bi bi-instagram"></i></a>
+        <!-- Link para o LinkedIn -->
+        <a href="#" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+    </aside>
+
+    <!-- Início da área principal com título e texto -->
+    <main class="content-area">
+        <!-- Título principal da página -->
+        <h1 class="h1">🦅 Eagles Football Team – Desde 1984
+        </h1>
+        <!-- Texto descritivo -->
+        <p>Fundado em 1984, o Eagles nasceu com a missão de unir paixão, disciplina e garra dentro e fora de campo.
+            Desde os primeiros jogos, o time se destacou pela sua força defensiva implacável e pelo ataque explosivo,
+            conquistando respeito e admiração em cada temporada.
+
+            Com as cores laranja, preto e branco, o uniforme simboliza a energia, a determinação e o espírito de luta da
+            equipe. O mascote, uma águia imponente, representa a visão estratégica e a coragem que carregamos em cada
+            partida.
+
+            Ao longo dos anos, o Eagles construiu uma legião fiel de torcedores, conhecida como a “Fúria Alada”, que
+            transforma cada jogo em uma verdadeira festa nas arquibancadas.
+
+            Hoje, o time segue firme em sua trajetória, formando atletas de alto nível e inspirando novas gerações a
+            acreditar no poder do esporte, da união e da superação.
+
+            📣 Nosso grito de guerra ecoa alto: "Fly High, Eagles!"
+        </p>
+    </main>
+
+    <!-- Início do rodapé -->
+    <footer>
+        <!-- Texto do rodapé com ano e direitos reservados -->
+        <p>&copy; 2025 Todos os direitos reservados.</p>
+    </footer>
+
+    <!-- Inclui o JavaScript do Bootstrap via CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

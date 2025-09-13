@@ -1,0 +1,94 @@
+/* Define estilos para o elemento body */
+body {
+    min-height: 100vh;
+    /* Define a altura mínima como 100% da altura da viewport */
+    display: flex;
+    /* Usa flexbox para organizar o layout */
+    flex-direction: column;
+    background-color: #E9E2D3;
+    color: #000000;
+    /* Organiza os filhos do body em uma coluna vertical */
+}
+
+/* Define estilos para o elemento main */
+main {
+    flex: 1;
+    /* Faz o elemento main ocupar o espaço restante na direção vertical */
+}
+
+/* Define estilos para a área de conteúdo principal */
+.content-area {
+    max-width: 800px;
+    background-color: #FFFFFF;
+    border: 2px solid #E66B2E;
+    border-radius: 10px;
+
+
+    /* Define a largura máxima da área de conteúdo como 800 pixels */
+    margin: 0 auto;
+    background-color: #E9E2D3;
+    font-family: #E9E2D3;
+    /* Centraliza a área de conteúdo horizontalmente */
+    padding: 2rem;
+    /* Adiciona um preenchimento interno de 2rem em todos os lados */
+}
+
+/* Define estilos para a área da logo */
+.logo-area {
+    text-align: center;
+    /* Centraliza o conteúdo da área da logo horizontalmente */
+    padding: 2rem 0;
+    /* Adiciona preenchimento de 2rem na parte superior e inferior */
+}
+
+/* Define estilos para a imagem dentro da área da logo */
+.logo-area img {
+    max-width: 200px;
+    /* Define a largura máxima da imagem como 200 pixels */
+    height: auto;
+    /* Mantém a proporção da imagem ajustando a altura automaticamente */
+}
+
+/* Define estilos para o menu de redes sociais */
+.social-menu {
+    position: fixed;
+    /* Fixa o menu na posição especificada, mesmo com rolagem */
+    top: 50%;
+    /* Posiciona o menu verticalmente no centro da tela */
+    left: 0;
+    /* Alinha o menu à borda esquerda da tela */
+    transform: translateY(-50%);
+    /* Desloca o menu para cima em 50% de sua altura para centralizá-lo verticalmente */
+    background-color: #E66B2E;
+    /* Define a cor de fundo como cinza claro */
+    padding: 1rem;
+    /* Adiciona preenchimento interno de 1rem em todos os lados */
+    border-radius: 0 10px 10px 0;
+    /* Arredonda as bordas direita superior e inferior em 10 pixels */
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+    /* Adiciona uma sombra suave à direita e abaixo do menu */
+}
+
+/* Define estilos para os links do menu de redes sociais */
+.social-menu a {
+    display: block;
+    /* Faz cada link ocupar uma linha inteira */
+    margin: 0.5rem 0;
+    /* Adiciona margem de 0.5rem na parte superior e inferior */
+    color: #FFFFFF;
+    /* Define a cor dos ícones como cinza escuro */
+    font-size: 1.5rem;
+    transition: color 0.3s ease;
+    /* Define o tamanho da fonte dos ícones como 1.5rem */
+}
+
+/* Define estilos para o rodapé */
+footer {
+    background-color: #000000;
+    /* Define a cor de fundo do rodapé como cinza claro */
+    padding: 1rem 0;
+    /* Adiciona preenchimento de 1rem na parte superior e inferior */
+    text-align: center;
+    color: #FFFFFF;
+    /* Centraliza o texto do rodapé horizontalmente */
+}
